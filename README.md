@@ -33,6 +33,8 @@
 
 ## Also in the lab
 
+<!-- TODO: after renaming the repo to geometry-dash-rl, replace the Geometry Dash RL link below with the new URL. -->
+
 [Lunar Lander RL](https://github.com/Rishikpamuru/LunarLandingRL) &nbsp;·&nbsp; [Geometry Dash RL](https://github.com/Rishikpamuru/Geomtry-Dash-Rl) &nbsp;·&nbsp; [Plant Disease Detection](https://github.com/Rishikpamuru/Plant-Disease-Detection) &nbsp;·&nbsp; [Sales Prediction](https://github.com/Rishikpamuru/Sales-Pred)
 
 <sub>TypeScript · JavaScript · React · React Native · Node.js · Express · Python · PyTorch · Three.js · Prisma</sub>
